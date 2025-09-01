@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 100%;
+    margin: 20px 0;
+
+}
+
+nav {
+    background: #2c3e50;
+    color: white;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+.hero .container{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin: 2rem 2rem;
+    margin-bottom: 5rem;
+    padding: 4rem 1rem;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    padding-bottom: 2rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    padding-bottom: 2rem;
+}
+
+.hero button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* Contenct Cards  */
+
+.content-cards .container{
+    display: flex;
+    margin: 0 2rem;
+    gap: 2rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
