@@ -61,7 +61,7 @@ nav {
     padding-bottom: 2rem;
 }
 
-.hero button {
+button {
     background-color: #e74c3c;
     color: white;
     border: none;
@@ -74,7 +74,72 @@ nav {
 
 .content-cards .container{
     display: flex;
-    margin: 0 2rem;
+    margin: 2rem 2rem 6rem 2rem;
     gap: 2rem;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+}
+
+.content-card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.content-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.2);
+}
+
+.content-card h3 {
+    color: #2c3e50;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.content-card p {
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 2rem;
+
+}
+
+footer a {
+    text-decoration: none;
+    color: #bdc3c7;
+}
+
+footer li {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.footer-link {
+    list-style-type: none;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+footer p {
+    text-align: center;
+    color: #bdc3c7;
+}
+
+footer h4 {
+    color: #3498db;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.footer-bottom {
+    border-top: 1px solid #4a5f7a;
+    padding-top: 1rem;
 }
